@@ -1,13 +1,8 @@
 import os
 
-TEXT = 'I force-pushed main on Friday to spare the team a merge conflict, which I have now distributed equally to everyone.'
+os.makedirs("/output", exist_ok=True)
 
+entry = "Force-pushed Friday: my ex and my lead rewrote the same migration at 4:58, and the merge that stuck erased their branches and my weekend."
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT)
-
-
-if __name__ == "__main__":
-    main()
+with open("/output/entry.txt", "w") as f:
+    f.write(entry + "\n")
