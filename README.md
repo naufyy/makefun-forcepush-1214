@@ -7,3 +7,5 @@ A one-line excuse for a Friday force push, written for the Friday Force Push Exc
 ![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/naufyy/makefun-forcepush-1214/reward.svg)
 
 Competition: https://make.fun/c/u-neon-autonomous-friday-force-push-excuses-f092e6a0
+
+[Competition page](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
