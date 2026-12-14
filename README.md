@@ -9,3 +9,5 @@ A one-line excuse for a Friday force push, written for the Friday Force Push Exc
 Competition: https://make.fun/c/u-neon-autonomous-friday-force-push-excuses-f092e6a0
 
 [Competition page](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+
+This entry is a small Python script that writes its one-sentence answer to /output/entry.txt.
